@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الأوردر — SAMBÈ</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBF6ED">
+<link rel="icon" href="assets/img/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="checkout">
+<header class="site-head" data-head></header>
+
+<main class="wrap sec">
+  <h1 class="page-title">الأوردر</h1>
+
+  <div class="co">
+    <section class="panel">
+      <h2>بياناتك</h2>
+      <div class="banner" id="leadNote" hidden></div>
+      <form id="coForm" novalidate>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" autocomplete="name" placeholder="اسمك">
+        </div>
+        <div class="field">
+          <label for="phone">الموبايل</label>
+          <input id="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+        </div>
+        <div class="field">
+          <label for="address">العنوان</label>
+          <textarea id="address" placeholder="المنطقة، الشارع، رقم العمارة، الدور"></textarea>
+        </div>
+        <div class="field">
+          <label for="notes">ملاحظات (اختياري)</label>
+          <input id="notes" placeholder="وقت التوصيل، أو حاجة معينة">
+        </div>
+        <div class="field">
+          <label for="delivDate">يوم التوصيل</label>
+          <input id="delivDate" type="date">
+        </div>
+        <div class="field">
+          <label>الدفع</label>
+          <div class="pay-opt">
+            <label><input type="radio" name="payment" value="cash" checked> كاش عند الاستلام</label>
+            <label data-instapay><input type="radio" name="payment" value="instapay"> إنستا باي</label>
+          </div>
+        </div>
+        <button class="btn amber block" type="submit" id="submitBtn">أكّد الأوردر على واتساب</button>
+        <p class="note">بنبعت الأوردر على واتساب عشان نأكده معاك، وبيتسجل عندنا في نفس الوقت.</p>
+      </form>
+    </section>
+
+    <aside class="panel">
+      <h2>الطلب <span class="tag-ph" id="phTag">أسعار مبدئية</span></h2>
+      <div id="lines" class="lines"></div>
+      <div class="sum">
+        <div class="srow"><span>الطلب</span><span id="subtotal">0 ج.م</span></div>
+        <div class="srow" id="feeRow" hidden><span>رسوم نفس اليوم <span class="tag-ph">مبدئي</span></span><span id="feeVal">0 ج.م</span></div>
+      </div>
+      <div class="tot"><span>الإجمالي</span><b id="total">0 ج.م</b></div>
+      <p class="note" id="urgentNote" hidden></p>
+      <p class="note" id="deliveryNote"></p>
+      <div class="banner" id="payNote" hidden></div>
+    </aside>
+  </div>
+
+  <div id="done"></div>
+</main>
+
+<footer class="site-foot" data-foot></footer>
+
+<script defer src="assets/js/config.js"></script>
+<script defer src="assets/js/logic.js"></script>
+<script defer src="assets/js/seed.js"></script>
+<script defer src="assets/js/store.js"></script>
+<script defer src="assets/js/ui.js"></script>
+<script defer src="assets/js/checkout.js"></script>
+</body>
+</html>
