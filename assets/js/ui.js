@@ -41,7 +41,7 @@ window.SAMBE_UI = (function () {
         '<a href="bestsellers.html">الأكثر مبيعاً</a>' +
         '<a href="contact.html">تواصل</a>' +
       '</div>' +
-      '<div class="copy">SAMBÈ — سمبوسة معمولة في البيت. الدفع كاش عند الاستلام أو إنستا باي.</div>' +
+      '<div class="copy">SAMBÈ — سمبوسة تاخدها وتقليها في البيت. الموقع في مرحلة معاينة.</div>' +
       '</div>';
   }
 
@@ -57,7 +57,7 @@ window.SAMBE_UI = (function () {
     if (document.querySelector('.preview-bar')) return;
     var d = document.createElement('div');
     d.className = 'preview-bar';
-    d.innerHTML = 'نسخة معاينة — <b>الأسعار ورسوم نفس اليوم أرقام مبدئية</b>، والموقع لسه مش منشور';
+    d.innerHTML = 'نسخة معاينة — <b>الأسعار ورسوم نفس اليوم أرقام مبدئية</b>، والطلب لسه مش متفعّل';
     document.body.insertBefore(d, document.body.firstChild);
   }
 
@@ -80,24 +80,39 @@ window.SAMBE_UI = (function () {
   }
 
   function itemCard(item) {
-    var img = item.image
-      ? '<img src="' + esc(item.image) + '" alt="' + esc(item.name) + '" loading="lazy">'
-      : '<span class="ph-empty">صورة الصنف</span>';
-    return '<article class="item' + (item.available === false ? ' off' : '') + '">' +
-      '<div class="ph' + (item.image ? '' : ' blank') + '">' + img + (item.available === false ? '<span class="tag-off">خلص دلوقتي</span>' : '') + '</div>' +
+    var price = '<span class="price">' + (Number(item.price) || 0) + ' <small>ج.م</small></span>' +
+      ((window.SAMBE_CONFIG || {}).preview ? '<span class="tag-ph">مبدئي</span>' : '');
+    var add = item.available === false ? '' : '<button class="add" data-add="' + esc(item.id) + '">أضِف</button>';
+    var off = item.available === false ? ' off' : '';
+
+    if (!item.image) {
+      return '<article class="item noimg' + off + '">' +
+        '<div class="bd">' +
+          '<h3>' + esc(item.name) + '</h3>' +
+          (item.desc ? '<p class="d">' + esc(item.desc) + '</p>' : '') +
+          '<div class="row">' + price + add + '</div>' +
+        '</div></article>';
+    }
+    return '<article class="item' + off + '">' +
+      '<div class="ph"><img src="' + esc(item.image) + '" alt="' + esc(item.name) + '" loading="lazy">' +
+        (item.available === false ? '<span class="tag-off">خلص دلوقتي</span>' : '') + '</div>' +
       '<div class="bd">' +
         '<h3>' + esc(item.name) + '</h3>' +
         (item.desc ? '<p class="d">' + esc(item.desc) + '</p>' : '') +
-        '<div class="row"><span class="price">' + (Number(item.price) || 0) + ' <small>ج.م</small></span>' +
-        ((window.SAMBE_CONFIG || {}).preview ? '<span class="tag-ph">مبدئي</span>' : '') +
-        (item.available === false ? '' : '<button class="add" data-add="' + esc(item.id) + '">أضِف</button>') +
-        '</div>' +
+        '<div class="row">' + price + add + '</div>' +
       '</div></article>';
+  }
+
+  /* الأصناف اللي لسه من غير صور بتتعرض كسطور قائمة، واللي ليها صورة ككروت. */
+  function itemsBlock(items) {
+    var anyImg = false;
+    for (var i = 0; i < items.length; i++) if (items[i].image) { anyImg = true; break; }
+    return '<div class="' + (anyImg ? 'grid' : 'list') + '">' + items.map(itemCard).join('') + '</div>';
   }
 
   function emptyBlock(text) {
     return '<div class="empty"><p>' + esc(text) + '</p></div>';
   }
 
-  return { esc: esc, mount: mount, mountPreviewBar: mountPreviewBar, toast: toast, badge: badge, itemCard: itemCard, emptyBlock: emptyBlock };
+  return { esc: esc, mount: mount, mountPreviewBar: mountPreviewBar, toast: toast, badge: badge, itemCard: itemCard, itemsBlock: itemsBlock, emptyBlock: emptyBlock };
 })();

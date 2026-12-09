@@ -319,3 +319,25 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 .preview-bar b{font-weight:600}
 .tag-ph{font-size:11px;font-weight:500;color:var(--gold-ink);margin-inline-start:6px;
   vertical-align:middle;white-space:nowrap}
+
+/* قائمة الأصناف من غير صور: سطور هادية بدل كروت فاضية */
+.list{display:flex;flex-direction:column;border-top:1px solid var(--line2)}
+.item.noimg{background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--line2)}
+.item.noimg .bd{flex-direction:row;align-items:baseline;gap:6px 18px;flex-wrap:wrap;padding:15px 2px}
+.item.noimg h3{font-size:16px;font-weight:600;flex:0 0 auto}
+.item.noimg .d{flex:1 1 240px;font-size:13px;color:var(--ink2);margin:0;line-height:1.7}
+.item.noimg .row{margin:0;padding:0;border:0;gap:10px;flex:0 0 auto}
+.item.noimg .add{min-height:34px;padding:6px 13px}
+@media(max-width:520px){
+  .item.noimg .bd{padding:13px 2px;gap:3px 12px}
+  .item.noimg .d{flex:1 1 100%;order:3}
+  .item.noimg .row{order:2;margin-inline-start:auto}
+}
+
+/* خطوات الطلب كقائمة مرقّمة */
+.lead-note{font-size:13.5px;color:var(--ink2);margin:0 0 10px}
+.steps-list{list-style:none;counter-reset:s;margin:0;padding:0;max-width:620px}
+.steps-list li{counter-increment:s;display:flex;gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line2)}
+.steps-list li::before{content:counter(s);font-size:12px;font-weight:600;color:var(--gold-ink);min-width:14px}
+.steps-list b{font-weight:600;font-size:15px;flex:0 0 auto}
+.steps-list span{font-size:13.5px;color:var(--ink2)}

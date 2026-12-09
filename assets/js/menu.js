@@ -74,14 +74,14 @@
     if (bestOnly) {
       var best = all.filter(function (i) { return i.best; });
       grid.innerHTML = best.length
-        ? '<div class="grid">' + best.map(UI.itemCard).join('') + '</div>'
+        ? UI.itemsBlock(best)
         : UI.emptyBlock('لسه مفيش أصناف متعلّمة «الأكثر مبيعاً».');
       return;
     }
     if (single) {
       var list = all.filter(function (i) { return i.category === single; });
       grid.innerHTML = list.length
-        ? '<div class="grid">' + list.map(UI.itemCard).join('') + '</div>'
+        ? UI.itemsBlock(list)
         : UI.emptyBlock('مفيش أصناف في القسم ده');
       return;
     }
@@ -91,7 +91,7 @@
         '<div class="catsec-h"><h2>' + UI.esc(c) + '</h2>' +
           (PAGE[c] ? '<a href="' + PAGE[c] + '">صفحة القسم</a>' : '') +
         '</div>' +
-        '<div class="grid">' + list.map(UI.itemCard).join('') + '</div></section>';
+        UI.itemsBlock(list) + '</section>';
     }).join('');
     grid.innerHTML = html || UI.emptyBlock('القائمة فاضية دلوقتي');
   }

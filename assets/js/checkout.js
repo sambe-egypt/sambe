@@ -15,6 +15,8 @@
     if (!(window.SAMBE_CONFIG || {}).preview) {
       var pt = document.getElementById('phTag');
       if (pt) pt.remove();
+      var pn = document.getElementById('previewNote');
+      if (pn) pn.remove();
     }
 
     var dn = document.getElementById('deliveryNote');

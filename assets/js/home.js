@@ -15,7 +15,7 @@
       var live = items.filter(function (i) { return i.available !== false && i.best; });
       if (!live.length) live = items.filter(function (i) { return i.available !== false; });
       live = live.slice(0, 4);
-      box.innerHTML = live.length ? live.map(UI.itemCard).join('') : UI.emptyBlock('القائمة فاضية دلوقتي');
+      box.innerHTML = live.length ? UI.itemsBlock(live) : UI.emptyBlock('القائمة فاضية دلوقتي');
       box.addEventListener('click', function (e) {
         var b = e.target.closest('[data-add]');
         if (!b) return;
