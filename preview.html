@@ -491,75 +491,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 
 <main>
 
-  <!-- ١) سلايدر إعلاني فوق -->
-  <section class="show" id="show" aria-roledescription="carousel" aria-label="SAMBÈ — سمبوسة">
-    <div class="show-track" id="showTrack">
-
-      <article class="slide is-on">
-        <div class="show-in">
-          <div class="show-txt">
-            <span class="show-eyebrow">SAMBÈ · سمبوسة</span>
-            <h1>بتتصنع لك أنت مخصوص</h1>
-            <p>مفيش حاجة بتتعمل وتتخزن. كل طلب بيتظبط لوحده، من العجينة للحشوة.</p>
-            <a class="btn amber" href="menu.html">شوف القائمة</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="slide">
-        <div class="show-in">
-          <div class="show-txt">
-            <span class="show-eyebrow">خامات مصرية ١٠٠٪</span>
-            <h1>لحمة وفراخ وجبنة، كلها من هنا</h1>
-            <p>مكوّنات مصرية، وتتبيلة بيتي، وحشوة على قدّ الطلب مش على قدّ المخزن.</p>
-            <a class="btn amber" href="menu.html">شوف الأصناف</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="slide">
-        <div class="show-in">
-          <div class="show-txt">
-            <span class="show-eyebrow">مواعيد الطلب</span>
-            <h1>اطلب قبلها بيومين</h1>
-            <p>عايزها الاثنين؟ اطلبها السبت. عايزها الخميس؟ اطلبها الثلاثاء.</p>
-            <a class="btn amber" href="#timing">شوف جدول الأيام</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="slide">
-        <div class="show-in">
-          <div class="show-txt">
-            <span class="show-eyebrow">عجلة الحظ</span>
-            <h1>لف العجلة واعرف خصمك</h1>
-            <p>كل زائر ليه لفة واحدة. جرّب حظك واعرف هتكسب إيه.</p>
-            <a class="btn amber" href="#luck">لف العجلة</a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <span class="show-badge">الطلب قبلها بيومين</span>
-
-    <div class="show-ui">
-      <button type="button" class="show-arrow" data-dir="-1" aria-label="السلايد اللي فات">›</button>
-      <div class="show-dots" id="showDots"></div>
-      <button type="button" class="show-arrow" data-dir="1" aria-label="السلايد اللي بعده">‹</button>
-    </div>
-  </section>
-
-  <!-- ٣) مواعيد الطلب -->
-  <section class="wrap sec" id="timing">
-    <div class="timing">
-      <h2 id="timingTitle">اطلب قبلها بيومين</h2>
-      <p class="big" id="timingLead">عايزها الاثنين؟ اطلبها السبت.</p>
-      <ul class="days" id="days"></ul>
-      <p class="timing-note" id="timingNote">بنشتغل على الطلب، فالحساب بيبدأ من يوم ما تبعت الأوردر.</p>
-    </div>
-  </section>
-
   <!-- ٤) عجلة الحظ -->
   <section class="wrap sec" id="luck">
     <div class="sec-head"><h2>عجلة الحظ</h2><span class="sec-note">لفة واحدة لكل زائر</span></div>
@@ -578,13 +509,49 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
         </div>
       </div>
       <div class="luck-txt">
-        <h3>جرّب حظك</h3>
+        <h3>جرّب حظك وهتكسب</h3>
         <p>لف العجلة واعرف خصمك. الخصم بيتحسب على أوردرك لما تبعتلنا على واتساب.</p>
         <button type="button" class="btn" data-spin>لف العجلة</button>
         <p class="luck-note">عرض واحد للزائر.</p>
       </div>
     </div>
     <div class="sr" id="luckLive" aria-live="polite"></div>
+  </section>
+
+  <!-- ١) سلايدر إعلاني فوق -->
+  <section class="show" id="show" aria-roledescription="carousel" aria-label="SAMBÈ — سمبوسة">
+    <div class="show-track" id="showTrack">
+<article class="slide is-on">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">SAMBÈ · سمبوسة</span>
+            <h1>بتتصنع لك أنت مخصوص</h1>
+            <p>مفيش حاجة بتتعمل وتتخزن. كل طلب بيتظبط لوحده، من العجينة للحشوة.</p>
+            <a class="btn amber" href="menu.html">شوف القائمة</a>
+          </div>
+        </div>
+      </article>
+
+<article class="slide">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">مواعيد الطلب</span>
+            <h1>اطلب قبلها بيومين</h1>
+            <p>عايزها الاثنين؟ اطلبها السبت. عايزها الخميس؟ اطلبها الثلاثاء.</p>
+            <a class="btn amber" href="menu.html">شوف القائمة</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <span class="show-badge">الطلب قبلها بيومين</span>
+
+    <div class="show-ui">
+      <button type="button" class="show-arrow" data-dir="-1" aria-label="السلايد اللي فات">›</button>
+      <div class="show-dots" id="showDots"></div>
+      <button type="button" class="show-arrow" data-dir="1" aria-label="السلايد اللي بعده">‹</button>
+    </div>
   </section>
 
   <!-- الأقسام -->
