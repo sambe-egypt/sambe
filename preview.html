@@ -365,20 +365,16 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 .show-track{position:relative;z-index:1;display:grid}
 .slide{grid-area:1/1;opacity:0;pointer-events:none;transition:opacity .85s ease}
 .slide.is-on{opacity:1;pointer-events:auto}
-.show-in{max-width:var(--max);margin:0 auto;padding:clamp(38px,5.4vw,62px) 18px clamp(64px,7vw,78px);
-  display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(20px,4vw,48px);align-items:center;
-  min-height:clamp(340px,50vh,470px)}
-.show-eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.18em;color:var(--gold-2);margin-bottom:14px}
-.show-txt h1{color:#FDF8EC;font-size:clamp(25px,4.2vw,42px);line-height:1.36;font-weight:600;letter-spacing:-.2px}
-.show-txt p{color:#E8D6C3;font-size:clamp(14px,1.5vw,16.5px);line-height:1.95;margin:14px 0 24px;max-width:46ch}
+.show-in{max-width:var(--max);margin:0 auto;padding:clamp(34px,5vw,56px) 18px clamp(58px,6vw,72px);
+  display:block}
+.show-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;
+  letter-spacing:.16em;color:var(--gold-2);margin-bottom:16px}
+.show-eyebrow::before{content:'';width:26px;height:2px;background:var(--gold-2);border-radius:2px}
+.show-txt h1{color:#FDF8EC;font-size:clamp(27px,4.8vw,48px);line-height:1.3;font-weight:600;
+  letter-spacing:-.3px;max-width:19ch}
+.show-txt p{color:#EEDCC8;font-size:clamp(14.5px,1.6vw,17px);line-height:1.95;margin:16px 0 26px;max-width:48ch}
 .show-txt .btn.amber{padding:12px 22px}
-.show-art{display:grid;place-items:center;position:relative}
-.show-art::before{content:'';position:absolute;width:min(72%,248px);aspect-ratio:1/1;border-radius:50%;
-  border:1px solid rgba(245,124,31,.20);background:radial-gradient(circle,rgba(245,124,31,.07),rgba(245,124,31,0) 70%)}
-.show-art svg{width:min(100%,300px);height:auto;fill:none;stroke:var(--gold-2);stroke-width:2.4;
-  stroke-linecap:round;stroke-linejoin:round;opacity:.92;transform-origin:50% 55%}
-.slide.is-on .show-art svg{animation:ken 11s ease-out both}
-@keyframes ken{from{transform:scale(.93) rotate(-2.5deg)}to{transform:scale(1.05) rotate(1.5deg)}}
+.slide.is-on @keyframes ken{from{transform:scale(.93) rotate(-2.5deg)}to{transform:scale(1.05) rotate(1.5deg)}}
 .show-badge{position:absolute;z-index:3;inset-block-end:16px;inset-inline-start:18px;
   background:var(--gold-2);color:var(--burgundy);font-size:12px;font-weight:600;
   padding:5px 12px;border-radius:999px;letter-spacing:.01em}
@@ -394,16 +390,13 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 .show-arrow:hover{background:rgba(247,231,206,.12);border-color:rgba(247,231,206,.6)}
 @media(max-width:820px){
   .show-in{grid-template-columns:1fr;gap:10px;padding-block:34px 66px;min-height:0;text-align:start}
-  .show-art{order:2}
-  .show-art svg{width:min(62%,190px)}
-  .show-txt h1{font-size:clamp(24px,7vw,32px)}
+      .show-txt h1{font-size:clamp(24px,7vw,32px)}
   .show-txt p{margin:12px 0 18px}
-  .show-badge{inset-block-start:auto;inset-block-end:50px;inset-inline-start:auto;inset-inline-end:14px;font-size:11px}
+  .show-badge{inset-block-start:14px;inset-block-end:auto;inset-inline-start:auto;inset-inline-end:14px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){
   .slide{transition:none}
-  .slide.is-on .show-art svg{animation:none}
-}
+  .slide.is-on }
 
 /* ================= ٢) أشكال السمبوسة ================= */
 .shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -413,7 +406,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 .shape svg{width:78px;height:78px;margin:0 auto 10px;fill:none;stroke:var(--burgundy);
   stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .shape svg .fl{fill:rgba(74,36,16,.055);stroke:none}
-.show-art svg .fl{fill:rgba(245,124,31,.10);stroke:none}
 .shape b{display:block;font-size:15px;font-weight:600}
 .shape small{display:block;font-size:12px;color:var(--ink2);margin-top:3px;line-height:1.7}
 @media(max-width:680px){
@@ -493,41 +485,7 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
 </head>
 <body data-page="home">
 
-<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="sh-tri" viewBox="0 0 200 200">
-    <path class="fl" d="M 100 30 L 172 166 L 28 166 Z"/>
-    <path d="M 100 30 L 172 166 L 28 166 Z"/>
-    <path d="M 100 52 L 148 148 L 52 148 Z"/>
-    <path d="M 100 30 L 100 52"/>
-  </symbol>
-  <symbol id="sh-half" viewBox="0 0 200 200">
-    <path class="fl" d="M 86.8 174.8 L 82.5 174.0 L 78.2 172.8 L 74.0 171.4 L 69.9 169.8 L 65.9 167.9 L 62.0 165.8 L 58.2 163.5 L 54.6 161.0 L 51.1 158.2 L 47.8 155.3 L 44.7 152.2 L 41.8 148.9 L 39.0 145.4 L 36.5 141.8 L 34.2 138.0 L 32.1 134.1 L 30.2 130.1 L 28.6 126.0 L 27.2 121.8 L 26.0 117.5 L 25.2 113.2 L 24.5 108.8 L 24.1 104.4 L 24.0 100.0 L 24.1 95.6 L 24.5 91.2 L 25.2 86.8 L 26.0 82.5 L 27.2 78.2 L 28.6 74.0 L 30.2 69.9 L 32.1 65.9 L 34.2 62.0 L 36.5 58.2 L 39.0 54.6 L 41.8 51.1 L 44.7 47.8 L 47.8 44.7 L 51.1 41.8 L 54.6 39.0 L 58.2 36.5 L 62.0 34.2 L 65.9 32.1 L 69.9 30.2 L 74.0 28.6 L 78.2 27.2 L 82.5 26.0 L 86.8 25.2 L 86.8 25.2 L 94.7 17.5 L 103.2 10.7 L 112.4 4.7 L 122.2 -0.3 L 132.4 -4.3 L 143.0 -7.2 L 153.8 -9.1 L 164.7 -10.0 L 175.7 -9.7 L 186.5 -8.3 L 197.2 -5.9 L 207.6 -2.4 L 217.6 2.1 L 227.1 7.6 L 236.0 14.0 L 244.2 21.3 L 251.7 29.3 L 258.3 38.0 L 264.0 47.4 L 268.8 57.3 L 272.5 67.6 L 275.2 78.2 L 276.9 89.0 L 277.4 100.0 L 276.9 111.0 L 275.2 121.8 L 272.5 132.4 L 268.8 142.7 L 264.0 152.6 L 258.3 162.0 L 251.7 170.7 L 244.2 178.7 L 236.0 186.0 L 227.1 192.4 L 217.6 197.9 L 207.6 202.4 L 197.2 205.9 L 186.5 208.3 L 175.7 209.7 L 164.7 210.0 L 153.8 209.1 L 143.0 207.2 L 132.4 204.3 L 122.2 200.3 L 112.4 195.3 L 103.2 189.3 L 94.7 182.5 L 86.8 174.8 Z"/>
-    <path d="M 86.8 174.8 L 82.5 174.0 L 78.2 172.8 L 74.0 171.4 L 69.9 169.8 L 65.9 167.9 L 62.0 165.8 L 58.2 163.5 L 54.6 161.0 L 51.1 158.2 L 47.8 155.3 L 44.7 152.2 L 41.8 148.9 L 39.0 145.4 L 36.5 141.8 L 34.2 138.0 L 32.1 134.1 L 30.2 130.1 L 28.6 126.0 L 27.2 121.8 L 26.0 117.5 L 25.2 113.2 L 24.5 108.8 L 24.1 104.4 L 24.0 100.0 L 24.1 95.6 L 24.5 91.2 L 25.2 86.8 L 26.0 82.5 L 27.2 78.2 L 28.6 74.0 L 30.2 69.9 L 32.1 65.9 L 34.2 62.0 L 36.5 58.2 L 39.0 54.6 L 41.8 51.1 L 44.7 47.8 L 47.8 44.7 L 51.1 41.8 L 54.6 39.0 L 58.2 36.5 L 62.0 34.2 L 65.9 32.1 L 69.9 30.2 L 74.0 28.6 L 78.2 27.2 L 82.5 26.0 L 86.8 25.2 L 86.8 25.2 L 94.7 17.5 L 103.2 10.7 L 112.4 4.7 L 122.2 -0.3 L 132.4 -4.3 L 143.0 -7.2 L 153.8 -9.1 L 164.7 -10.0 L 175.7 -9.7 L 186.5 -8.3 L 197.2 -5.9 L 207.6 -2.4 L 217.6 2.1 L 227.1 7.6 L 236.0 14.0 L 244.2 21.3 L 251.7 29.3 L 258.3 38.0 L 264.0 47.4 L 268.8 57.3 L 272.5 67.6 L 275.2 78.2 L 276.9 89.0 L 277.4 100.0 L 276.9 111.0 L 275.2 121.8 L 272.5 132.4 L 268.8 142.7 L 264.0 152.6 L 258.3 162.0 L 251.7 170.7 L 244.2 178.7 L 236.0 186.0 L 227.1 192.4 L 217.6 197.9 L 207.6 202.4 L 197.2 205.9 L 186.5 208.3 L 175.7 209.7 L 164.7 210.0 L 153.8 209.1 L 143.0 207.2 L 132.4 204.3 L 122.2 200.3 L 112.4 195.3 L 103.2 189.3 L 94.7 182.5 L 86.8 174.8 Z"/>
-    <path d="M 80.2 160.9 L 75.5 159.1 L 70.9 157.0 L 66.6 154.6 L 62.4 151.8 L 58.4 148.7 L 54.7 145.3 L 51.3 141.6 L 48.2 137.6 L 45.4 133.4 L 43.0 129.1 L 40.9 124.5 L 39.1 119.8 L 37.8 114.9 L 36.8 110.0 L 36.2 105.0 L 36.0 100.0 L 36.2 95.0 L 36.8 90.0 L 37.8 85.1 L 39.1 80.2 L 40.9 75.5 L 43.0 70.9 L 45.4 66.6 L 48.2 62.4 L 51.3 58.4 L 54.7 54.7 L 58.4 51.3 L 62.4 48.2 L 66.6 45.4 L 70.9 43.0 L 75.5 40.9 L 80.2 39.1"/>
-  </symbol>
-  <symbol id="sh-roll" viewBox="0 0 200 200">
-    <g transform="rotate(-18 100 100)">
-      <rect class="fl" x="26" y="78" width="148" height="44" rx="22"/>
-      <rect x="26" y="78" width="148" height="44" rx="22"/>
-      <ellipse cx="148" cy="100" rx="17" ry="22"/>
-      <path d="M58 82 q5 18 0 36 M88 82 q5 18 0 36 M118 82 q5 18 0 36"/>
-    </g>
-  </symbol>
-  <symbol id="sh-flower" viewBox="0 0 200 200">
-    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(0 100 100)"/>
-    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(0 100 100)"/>
-    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(72 100 100)"/>
-    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(72 100 100)"/>
-    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(144 100 100)"/>
-    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(144 100 100)"/>
-    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(216 100 100)"/>
-    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(216 100 100)"/>
-    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(288 100 100)"/>
-    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(288 100 100)"/>
-    <circle class="fl" cx="100" cy="100" r="13"/>
-    <circle cx="100" cy="100" r="13"/>
-  </symbol>
-</svg>
+
 
 <header class="site-head" data-head></header>
 
@@ -545,7 +503,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
             <p>مفيش حاجة بتتعمل وتتخزن. كل طلب بيتظبط لوحده، من العجينة للحشوة.</p>
             <a class="btn amber" href="menu.html">شوف القائمة</a>
           </div>
-          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-tri"/></svg></div>
         </div>
       </article>
 
@@ -557,7 +514,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
             <p>مكوّنات مصرية، وتتبيلة بيتي، وحشوة على قدّ الطلب مش على قدّ المخزن.</p>
             <a class="btn amber" href="menu.html">شوف الأصناف</a>
           </div>
-          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-half"/></svg></div>
         </div>
       </article>
 
@@ -569,7 +525,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
             <p>عايزها الاثنين؟ اطلبها السبت. عايزها الخميس؟ اطلبها الثلاثاء.</p>
             <a class="btn amber" href="#timing">شوف جدول الأيام</a>
           </div>
-          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-roll"/></svg></div>
         </div>
       </article>
 
@@ -581,7 +536,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
             <p>كل زائر ليه لفة واحدة. جرّب حظك واعرف هتكسب إيه.</p>
             <a class="btn amber" href="#luck">لف العجلة</a>
           </div>
-          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-flower"/></svg></div>
         </div>
       </article>
 
@@ -593,29 +547,6 @@ button,.btn,.add,.tabs button,.arow .acts button,.ctile,.socials a{
       <button type="button" class="show-arrow" data-dir="-1" aria-label="السلايد اللي فات">›</button>
       <div class="show-dots" id="showDots"></div>
       <button type="button" class="show-arrow" data-dir="1" aria-label="السلايد اللي بعده">‹</button>
-    </div>
-  </section>
-
-  <!-- ٢) أشكال السمبوسة -->
-  <section class="wrap sec" id="shapes">
-    <div class="sec-head"><h2>أشكال السمبوسة</h2><a href="menu.html">شوف القائمة</a></div>
-    <div class="shapes">
-      <a class="shape" href="menu.html">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-tri"/></svg>
-        <b>مثلث</b><small>مطوية على شكل مثلث</small>
-      </a>
-      <a class="shape" href="menu.html">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-half"/></svg>
-        <b>هلال</b><small>مطوية على شكل هلال</small>
-      </a>
-      <a class="shape" href="menu.html">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-roll"/></svg>
-        <b>رول</b><small>ملفوفة على شكل رول</small>
-      </a>
-      <a class="shape" href="menu.html">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-flower"/></svg>
-        <b>وردة</b><small>ملفوفة على شكل وردة</small>
-      </a>
     </div>
   </section>
 
@@ -1457,7 +1388,7 @@ window.SAMBE_UI = (function () {
         note.hidden = false;
         var fee = Number((st || {}).sameDayFee) || 0;
         note.textContent = 'بنشتغل على الطلب، فالحساب بيبدأ من يوم ما تبعت الأوردر.' +
-          (fee > 0 ? ' ويوم أقل من كده متاح برسوم إضافية، بنأكدها معاك على واتساب.' : '');
+          (fee > 0 ? ' ولو محتاجها أسرع من كده، متاح برسوم إضافية بنأكدها معاك على واتساب.' : '');
       }
     }
 
