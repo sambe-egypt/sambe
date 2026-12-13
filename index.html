@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SAMBÈ — سمبوسة تاخدها وتقليها في البيت</title>
-<meta name="description" content="SAMBÈ سامبي: سمبوسة تاخدها وتقليها في البيت. الموقع في مرحلة معاينة، والطلب لسه مش متفعّل.">
+<title>SAMBÈ — سمبوسة بتتصنع لك أنت مخصوص</title>
+<meta name="description" content="SAMBÈ سامبي: سمبوسة بتتصنع على الطلب. اطلب قبلها بيومين، تاخدها وتقليها في البيت. الموقع في مرحلة معاينة، والطلب لسه مش متفعّل.">
 <meta name="theme-color" content="#FBF6ED">
 <link rel="icon" href="assets/img/favicon.png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -14,24 +14,171 @@
 <link rel="stylesheet" href="assets/css/app.css">
 </head>
 <body data-page="home">
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="sh-tri" viewBox="0 0 200 200">
+    <path class="fl" d="M 100 30 L 172 166 L 28 166 Z"/>
+    <path d="M 100 30 L 172 166 L 28 166 Z"/>
+    <path d="M 100 52 L 148 148 L 52 148 Z"/>
+    <path d="M 100 30 L 100 52"/>
+  </symbol>
+  <symbol id="sh-half" viewBox="0 0 200 200">
+    <path class="fl" d="M 86.8 174.8 L 82.5 174.0 L 78.2 172.8 L 74.0 171.4 L 69.9 169.8 L 65.9 167.9 L 62.0 165.8 L 58.2 163.5 L 54.6 161.0 L 51.1 158.2 L 47.8 155.3 L 44.7 152.2 L 41.8 148.9 L 39.0 145.4 L 36.5 141.8 L 34.2 138.0 L 32.1 134.1 L 30.2 130.1 L 28.6 126.0 L 27.2 121.8 L 26.0 117.5 L 25.2 113.2 L 24.5 108.8 L 24.1 104.4 L 24.0 100.0 L 24.1 95.6 L 24.5 91.2 L 25.2 86.8 L 26.0 82.5 L 27.2 78.2 L 28.6 74.0 L 30.2 69.9 L 32.1 65.9 L 34.2 62.0 L 36.5 58.2 L 39.0 54.6 L 41.8 51.1 L 44.7 47.8 L 47.8 44.7 L 51.1 41.8 L 54.6 39.0 L 58.2 36.5 L 62.0 34.2 L 65.9 32.1 L 69.9 30.2 L 74.0 28.6 L 78.2 27.2 L 82.5 26.0 L 86.8 25.2 L 86.8 25.2 L 94.7 17.5 L 103.2 10.7 L 112.4 4.7 L 122.2 -0.3 L 132.4 -4.3 L 143.0 -7.2 L 153.8 -9.1 L 164.7 -10.0 L 175.7 -9.7 L 186.5 -8.3 L 197.2 -5.9 L 207.6 -2.4 L 217.6 2.1 L 227.1 7.6 L 236.0 14.0 L 244.2 21.3 L 251.7 29.3 L 258.3 38.0 L 264.0 47.4 L 268.8 57.3 L 272.5 67.6 L 275.2 78.2 L 276.9 89.0 L 277.4 100.0 L 276.9 111.0 L 275.2 121.8 L 272.5 132.4 L 268.8 142.7 L 264.0 152.6 L 258.3 162.0 L 251.7 170.7 L 244.2 178.7 L 236.0 186.0 L 227.1 192.4 L 217.6 197.9 L 207.6 202.4 L 197.2 205.9 L 186.5 208.3 L 175.7 209.7 L 164.7 210.0 L 153.8 209.1 L 143.0 207.2 L 132.4 204.3 L 122.2 200.3 L 112.4 195.3 L 103.2 189.3 L 94.7 182.5 L 86.8 174.8 Z"/>
+    <path d="M 86.8 174.8 L 82.5 174.0 L 78.2 172.8 L 74.0 171.4 L 69.9 169.8 L 65.9 167.9 L 62.0 165.8 L 58.2 163.5 L 54.6 161.0 L 51.1 158.2 L 47.8 155.3 L 44.7 152.2 L 41.8 148.9 L 39.0 145.4 L 36.5 141.8 L 34.2 138.0 L 32.1 134.1 L 30.2 130.1 L 28.6 126.0 L 27.2 121.8 L 26.0 117.5 L 25.2 113.2 L 24.5 108.8 L 24.1 104.4 L 24.0 100.0 L 24.1 95.6 L 24.5 91.2 L 25.2 86.8 L 26.0 82.5 L 27.2 78.2 L 28.6 74.0 L 30.2 69.9 L 32.1 65.9 L 34.2 62.0 L 36.5 58.2 L 39.0 54.6 L 41.8 51.1 L 44.7 47.8 L 47.8 44.7 L 51.1 41.8 L 54.6 39.0 L 58.2 36.5 L 62.0 34.2 L 65.9 32.1 L 69.9 30.2 L 74.0 28.6 L 78.2 27.2 L 82.5 26.0 L 86.8 25.2 L 86.8 25.2 L 94.7 17.5 L 103.2 10.7 L 112.4 4.7 L 122.2 -0.3 L 132.4 -4.3 L 143.0 -7.2 L 153.8 -9.1 L 164.7 -10.0 L 175.7 -9.7 L 186.5 -8.3 L 197.2 -5.9 L 207.6 -2.4 L 217.6 2.1 L 227.1 7.6 L 236.0 14.0 L 244.2 21.3 L 251.7 29.3 L 258.3 38.0 L 264.0 47.4 L 268.8 57.3 L 272.5 67.6 L 275.2 78.2 L 276.9 89.0 L 277.4 100.0 L 276.9 111.0 L 275.2 121.8 L 272.5 132.4 L 268.8 142.7 L 264.0 152.6 L 258.3 162.0 L 251.7 170.7 L 244.2 178.7 L 236.0 186.0 L 227.1 192.4 L 217.6 197.9 L 207.6 202.4 L 197.2 205.9 L 186.5 208.3 L 175.7 209.7 L 164.7 210.0 L 153.8 209.1 L 143.0 207.2 L 132.4 204.3 L 122.2 200.3 L 112.4 195.3 L 103.2 189.3 L 94.7 182.5 L 86.8 174.8 Z"/>
+    <path d="M 80.2 160.9 L 75.5 159.1 L 70.9 157.0 L 66.6 154.6 L 62.4 151.8 L 58.4 148.7 L 54.7 145.3 L 51.3 141.6 L 48.2 137.6 L 45.4 133.4 L 43.0 129.1 L 40.9 124.5 L 39.1 119.8 L 37.8 114.9 L 36.8 110.0 L 36.2 105.0 L 36.0 100.0 L 36.2 95.0 L 36.8 90.0 L 37.8 85.1 L 39.1 80.2 L 40.9 75.5 L 43.0 70.9 L 45.4 66.6 L 48.2 62.4 L 51.3 58.4 L 54.7 54.7 L 58.4 51.3 L 62.4 48.2 L 66.6 45.4 L 70.9 43.0 L 75.5 40.9 L 80.2 39.1"/>
+  </symbol>
+  <symbol id="sh-roll" viewBox="0 0 200 200">
+    <g transform="rotate(-18 100 100)">
+      <rect class="fl" x="26" y="78" width="148" height="44" rx="22"/>
+      <rect x="26" y="78" width="148" height="44" rx="22"/>
+      <ellipse cx="148" cy="100" rx="17" ry="22"/>
+      <path d="M58 82 q5 18 0 36 M88 82 q5 18 0 36 M118 82 q5 18 0 36"/>
+    </g>
+  </symbol>
+  <symbol id="sh-flower" viewBox="0 0 200 200">
+    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(0 100 100)"/>
+    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(0 100 100)"/>
+    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(72 100 100)"/>
+    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(72 100 100)"/>
+    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(144 100 100)"/>
+    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(144 100 100)"/>
+    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(216 100 100)"/>
+    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(216 100 100)"/>
+    <ellipse class="fl" cx="100" cy="56" rx="17" ry="30" transform="rotate(288 100 100)"/>
+    <ellipse cx="100" cy="56" rx="17" ry="30" transform="rotate(288 100 100)"/>
+    <circle class="fl" cx="100" cy="100" r="13"/>
+    <circle cx="100" cy="100" r="13"/>
+  </symbol>
+</svg>
+
 <header class="site-head" data-head></header>
 
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid two">
-      <div>
-        <span class="eyebrow">SAMBÈ · سامبي</span>
-        <h1>سمبوسة تاخدها وتقليها في البيت.</h1>
-        <p class="lead">بتتعمل على الطلب. الموقع ده معاينة: القائمة والأسعار معروضة للمراجعة، والطلب لسه مش متفعّل.</p>
-        <div class="cta-row">
-          <a class="btn amber" href="menu.html">شوف القائمة</a>
-          <a class="btn ghost" href="#how">إزاي بيشتغل</a>
+
+  <!-- ١) سلايدر إعلاني فوق -->
+  <section class="show" id="show" aria-roledescription="carousel" aria-label="SAMBÈ — سمبوسة">
+    <div class="show-track" id="showTrack">
+
+      <article class="slide is-on">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">SAMBÈ · سمبوسة</span>
+            <h1>بتتصنع لك أنت مخصوص</h1>
+            <p>مفيش حاجة بتتعمل وتتخزن. كل طلب بيتظبط لوحده، من العجينة للحشوة.</p>
+            <a class="btn amber" href="menu.html">شوف القائمة</a>
+          </div>
+          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-tri"/></svg></div>
         </div>
-      </div>
-      <div class="hero-art"><img src="assets/img/logo.png" alt="SAMBÈ"></div>
+      </article>
+
+      <article class="slide">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">خامات مصرية ١٠٠٪</span>
+            <h1>لحمة وفراخ وجبنة، كلها من هنا</h1>
+            <p>مكوّنات مصرية، وتتبيلة بيتي، وحشوة على قدّ الطلب مش على قدّ المخزن.</p>
+            <a class="btn amber" href="menu.html">شوف الأصناف</a>
+          </div>
+          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-half"/></svg></div>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">مواعيد الطلب</span>
+            <h1>اطلب قبلها بيومين</h1>
+            <p>عايزها الاثنين؟ اطلبها السبت. عايزها الخميس؟ اطلبها الثلاثاء.</p>
+            <a class="btn amber" href="#timing">شوف جدول الأيام</a>
+          </div>
+          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-roll"/></svg></div>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="show-in">
+          <div class="show-txt">
+            <span class="show-eyebrow">عجلة الحظ</span>
+            <h1>لف العجلة واعرف خصمك</h1>
+            <p>كل زائر ليه لفة واحدة. جرّب حظك واعرف هتكسب إيه.</p>
+            <a class="btn amber" href="#luck">لف العجلة</a>
+          </div>
+          <div class="show-art"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-flower"/></svg></div>
+        </div>
+      </article>
+
+    </div>
+
+    <span class="show-badge">الطلب قبلها بيومين</span>
+
+    <div class="show-ui">
+      <button type="button" class="show-arrow" data-dir="-1" aria-label="السلايد اللي فات">›</button>
+      <div class="show-dots" id="showDots"></div>
+      <button type="button" class="show-arrow" data-dir="1" aria-label="السلايد اللي بعده">‹</button>
     </div>
   </section>
 
+  <!-- ٢) أشكال السمبوسة -->
+  <section class="wrap sec" id="shapes">
+    <div class="sec-head"><h2>أشكال السمبوسة</h2><a href="menu.html">شوف القائمة</a></div>
+    <div class="shapes">
+      <a class="shape" href="menu.html">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-tri"/></svg>
+        <b>مثلث</b><small>مطوية على شكل مثلث</small>
+      </a>
+      <a class="shape" href="menu.html">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-half"/></svg>
+        <b>هلال</b><small>مطوية على شكل هلال</small>
+      </a>
+      <a class="shape" href="menu.html">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-roll"/></svg>
+        <b>رول</b><small>ملفوفة على شكل رول</small>
+      </a>
+      <a class="shape" href="menu.html">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#sh-flower"/></svg>
+        <b>وردة</b><small>ملفوفة على شكل وردة</small>
+      </a>
+    </div>
+  </section>
+
+  <!-- ٣) مواعيد الطلب -->
+  <section class="wrap sec" id="timing">
+    <div class="timing">
+      <h2 id="timingTitle">اطلب قبلها بيومين</h2>
+      <p class="big" id="timingLead">عايزها الاثنين؟ اطلبها السبت.</p>
+      <ul class="days" id="days"></ul>
+      <p class="timing-note" id="timingNote">بنشتغل على الطلب، فالحساب بيبدأ من يوم ما تبعت الأوردر.</p>
+    </div>
+  </section>
+
+  <!-- ٤) عجلة الحظ -->
+  <section class="wrap sec" id="luck">
+    <div class="sec-head"><h2>عجلة الحظ</h2><span class="sec-note">لفة واحدة لكل زائر</span></div>
+    <div class="luck" id="luckBox">
+      <div class="luck-wheel">
+        <span class="luck-pointer" aria-hidden="true"></span>
+        <div class="wheel">
+          <div class="wheel-face" id="wheelFace">
+            <span class="seg seg-win" style="--a:0deg"><i>١٠٪ خصم</i></span>
+            <span class="seg" style="--a:72deg"><i>٢٠٪ خصم</i></span>
+            <span class="seg" style="--a:144deg"><i>٣٠٪ خصم</i></span>
+            <span class="seg" style="--a:216deg"><i>٥ قطع فري</i></span>
+            <span class="seg" style="--a:288deg"><i>هارد لك</i></span>
+          </div>
+          <button type="button" class="wheel-hub" data-spin aria-label="لف العجلة">لِف</button>
+        </div>
+      </div>
+      <div class="luck-txt">
+        <h3>جرّب حظك</h3>
+        <p>لف العجلة واعرف خصمك. الخصم بيتحسب على أوردرك لما تبعتلنا على واتساب.</p>
+        <button type="button" class="btn" data-spin>لف العجلة</button>
+        <p class="luck-note">عرض واحد للزائر.</p>
+      </div>
+    </div>
+    <div class="sr" id="luckLive" aria-live="polite"></div>
+  </section>
+
+  <!-- الأقسام -->
   <section class="wrap sec">
     <div class="sec-head"><h2>الأقسام</h2><a href="menu.html">كل الأصناف</a></div>
     <div class="cats">
@@ -66,5 +213,7 @@
 <script defer src="assets/js/store.js"></script>
 <script defer src="assets/js/ui.js"></script>
 <script defer src="assets/js/home.js"></script>
+<script defer src="assets/js/home-ui.js"></script>
+<script defer src="assets/js/wheel.js"></script>
 </body>
 </html>
